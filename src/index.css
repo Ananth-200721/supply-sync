@@ -1,0 +1,148 @@
+@import "tailwindcss";
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;600&display=swap');
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+/* Base resets */
+body {
+  background-color: #020617;
+  color: #e2e8f0;
+  font-family: var(--font-sans);
+}
+
+/* Custom design system override for Immersive UI */
+#root-container {
+  background-color: #020617 !important;
+  color: #f1f5f9 !important;
+}
+
+/* Card overrides */
+#root-container .bg-white {
+  background-color: rgba(15, 23, 42, 0.55) !important;
+  border-color: rgba(30, 41, 59, 0.8) !important;
+  backdrop-filter: blur(12px);
+  box-shadow: 0 10px 30px -10px rgba(0, 0, 0, 0.7) !important;
+}
+
+/* Soft gray section backgrounds */
+#root-container .bg-slate-50 {
+  background-color: rgba(2, 6, 23, 0.4) !important;
+}
+
+#root-container .bg-slate-100 {
+  background-color: rgba(30, 41, 59, 0.7) !important;
+  border-color: rgba(71, 85, 105, 0.4) !important;
+}
+
+#root-container .bg-slate-50\/50,
+#root-container .bg-slate-50\/70 {
+  background-color: rgba(15, 23, 42, 0.4) !important;
+}
+
+/* Border overrides */
+#root-container .border-slate-100,
+#root-container .border-slate-200,
+#root-container .border-slate-300 {
+  border-color: rgba(30, 41, 59, 0.8) !important;
+}
+
+/* Text overrides */
+#root-container .text-slate-900,
+#root-container .text-slate-950,
+#root-container .text-gray-900,
+#root-container .text-gray-950 {
+  color: #ffffff !important;
+}
+
+#root-container .text-slate-800,
+#root-container .text-slate-700,
+#root-container .text-gray-800 {
+  color: #f1f5f9 !important;
+}
+
+#root-container .text-slate-600,
+#root-container .text-gray-600 {
+  color: #cbd5e1 !important;
+}
+
+#root-container .text-slate-500,
+#root-container .text-gray-500 {
+  color: #94a3b8 !important;
+}
+
+/* Form input styling */
+#root-container input,
+#root-container select,
+#root-container textarea {
+  background-color: #020617 !important;
+  border-color: rgba(71, 85, 105, 0.4) !important;
+  color: #f8fafc !important;
+}
+
+#root-container input::placeholder,
+#root-container textarea::placeholder {
+  color: #475569 !important;
+}
+
+/* Buttons */
+#root-container .hover\:bg-slate-50:hover {
+  background-color: rgba(30, 41, 59, 0.6) !important;
+}
+
+#root-container .hover\:bg-slate-100:hover {
+  background-color: rgba(51, 65, 85, 0.6) !important;
+}
+
+/* Badge specific styling overrides */
+#root-container .bg-blue-50 {
+  background-color: rgba(30, 41, 59, 0.6) !important;
+  color: #60a5fa !important;
+}
+
+#root-container .bg-emerald-50 {
+  background-color: rgba(6, 78, 59, 0.3) !important;
+  color: #34d399 !important;
+}
+
+#root-container .bg-indigo-50 {
+  background-color: rgba(49, 46, 129, 0.3) !important;
+  color: #818cf8 !important;
+}
+
+#root-container .bg-amber-50 {
+  background-color: rgba(120, 53, 4, 0.3) !important;
+  color: #fbbf24 !important;
+}
+
+#root-container .bg-purple-50 {
+  background-color: rgba(88, 28, 135, 0.3) !important;
+  color: #c084fc !important;
+}
+
+#root-container .bg-red-50 {
+  background-color: rgba(127, 29, 29, 0.3) !important;
+  color: #f87171 !important;
+}
+
+/* Chart Text Colors for Recharts */
+#root-container .recharts-text {
+  fill: #94a3b8 !important;
+}
+#root-container .recharts-cartesian-grid-horizontal line,
+#root-container .recharts-cartesian-grid-vertical line {
+  stroke: rgba(30, 41, 59, 0.6) !important;
+}
+
+#root-container .recharts-legend-item-text {
+  color: #cbd5e1 !important;
+}
+
+/* Dialogs and Modals background override */
+#root-container .bg-white\/80,
+#root-container .bg-white\/90 {
+  background-color: rgba(15, 23, 42, 0.8) !important;
+}

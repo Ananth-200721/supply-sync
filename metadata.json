@@ -1,0 +1,6 @@
+{
+  "name": "SupplySync AI",
+  "description": "AI-powered Multi-Vendor Marketplace & Logistics Management Platform, featuring buyer, seller, warehouse, logistics, and admin modules.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
